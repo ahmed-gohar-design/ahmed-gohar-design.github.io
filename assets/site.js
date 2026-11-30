@@ -1,0 +1,3 @@
+(function(){var b=document.body,k='ag-lang';function set(l){b.setAttribute('data-lang',l);document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';try{localStorage.setItem(k,l)}catch(e){}[].forEach.call(document.querySelectorAll('.langbar button'),function(x){x.classList.toggle('on',x.getAttribute('data-set')===l)})}
+[].forEach.call(document.querySelectorAll('.langbar button'),function(x){x.addEventListener('click',function(){set(x.getAttribute('data-set'))})});
+var s='ar';try{s=localStorage.getItem(k)||'ar'}catch(e){}set(s)})();
